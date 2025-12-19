@@ -1,0 +1,15 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+# Variable files with secrets
+*.tfvars
+
+# Crash logs
+crash.log
+
+# OS / IDE
+.vscode/
+.DS_Store
