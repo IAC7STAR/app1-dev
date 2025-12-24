@@ -22,6 +22,10 @@ resource "azurerm_windows_virtual_machine" "app1_dev_vm" {
     azurerm_network_interface.app1_dev_nic.id
   ]
 
+depends_on = [
+    azurerm_virtual_network.hub_vnet
+  ]
+  
   os_disk {
     caching              = "ReadWrite"
     storage_account_type = "Standard_LRS"
